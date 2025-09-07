@@ -1,0 +1,191 @@
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+   background-image:url(hopag.jpeg) ;
+   background-position: center;
+   background-size: cover ;  
+ 
+   }
+
+
+
+table{
+
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}
+
+#img{
+    width: 60px;
+    border-radius: 50%;
+}
+
+ul#navLinks{
+           
+    padding: 0px;
+    margin: 0px;
+    text-align: center;
+ 
+}
+
+
+ul#navLinks > li{
+    border: 2px solid gray;
+    color: #fff;
+    background: rgb(182, 147, 101);
+    list-style: none;
+    display: inline-block;
+    text-align: center;
+    padding: 5px 25px;
+    border-radius: 10px;
+   
+}
+
+ul#navLinks > li:hover{
+    background-color:black;
+    border-radius: 30px;
+    cursor: pointer;
+  
+}
+
+
+
+h2 {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #fff;
+    text-align: center;
+  }
+
+  h3{
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    color: #252525f8;
+    text-align: left;
+  }
+
+div.cont{
+    border: 0px solid rgb(170, 35, 170);
+    width: 100%;
+    height: 1200px;
+    display: inline-block;
+    align-items: center;
+    position: relative;
+    bottom: 50% ;
+
+}
+
+
+div.cont > div {
+    width: 500px;
+    border: 2px solid black;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}
+
+#Signin{
+  position: absolute;
+  height: 500px; 
+  top: 50%;
+  left: 25%;
+  transform: translate(-50%,-50%);
+  width: 500px;
+  border-radius: 7px;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  
+}
+
+#Signup{
+    position: absolute;
+    height: 970px; 
+    top: 50%;
+    left: 75%;
+    transform: translate(-50%,-50%);
+    width: 500px;
+    border-radius: 7px;
+    
+  
+  }
+
+  #check:checked ~ .login{
+    display: block;
+  }
+
+#check{
+  display: none;
+}
+
+.container .form{
+  padding: 2rem;
+}
+
+
+.form header{
+  font-size: 1.8rem;
+  font-weight: 480;
+  text-align: center;
+  margin-bottom: 1.3rem;
+}
+
+ .form input{
+   height: 58px;
+   width: 100%;
+   padding: 0 13px;
+   font-size: 15px;
+   margin-bottom: 1.1rem;
+   border: 1px solid #000000;
+   border-radius: 6px;
+   outline: none;
+   
+ }
+
+ .form input:focus{
+   box-shadow: 0 1px 0 rgba(0,0,0,0.2);
+ }
+
+
+.form select{
+  height: 58px;
+  width: 100%;
+  padding: 0 13px;
+  font-size: 15px;
+  margin-bottom: 1.1rem;
+  border: 1px solid #000000;
+  border-radius: 6px;
+  outline: none;
+}
+
+.form input.button{
+  color: #fff;
+  background: rgb(182, 147, 101);
+  font-size: 1.1rem;
+  font-weight: 480;
+  letter-spacing: 1px;
+  margin-top: 1.5rem;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+.form input.button:hover{
+  background: #090a0a;
+}
+
+@media screen and (max-width:400px) {
+    .cont{
+        display: block;
+        width: 100% ;
+    }
+   
+}

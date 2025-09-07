@@ -1,0 +1,3 @@
+What would be the displacement of a particle moving in a circular path of radius r after a displacement of half a circle?|2πr|πr|2r|Zero
+The path length travelled by a body in a given time interval is known as|distance|velocity|acceleration|moment
+Which of the following possible?|velocity is zero, then the acceleration can be non-zero|moving at a constant velocity acceleration|distance and displacement are equal|All of the above

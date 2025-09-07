@@ -1,0 +1,183 @@
+
+
+[
+    {
+      "title": "What would be the displacement of a particle moving in a circular path of radius r after a displacement of half a circle?",
+      "answer_1": "2πr",
+      "answer_2": "πr",
+      "answer_3": "2r",
+      "answer_4": "Zero",
+      "right_answer": "2r"
+    },
+
+    {
+      "title": "The path length travelled by a body in a given time interval is known as....",
+      "answer_1": "distance",
+      "answer_2": "velocity",
+      "answer_3": "acceleration",
+      "answer_4": "moment",
+      "right_answer": "distance"
+    },
+
+    {
+      "title": "Which of the following situations is true and possible?",
+      "answer_1": "If the velocity of a body is zero, then the acceleration can be non-zero",
+      "answer_2": "A body moving at a constant velocity can have acceleration",
+      "answer_3": "The magnitude of distance and displacement are equal in a circular motion",
+      "answer_4": "All of the above",
+      "right_answer": "If the velocity of a body is zero, then the acceleration can be non-zero"
+    },
+
+    {
+        "title": " Suppose a boy is moving with a uniform velocity of 10 m/s on a merry-go-round ride. Which of the following is true of the given scenario?",
+        "answer_1": "The boy is at rest",
+        "answer_2": "The boy is moving with no acceleration",
+        "answer_3": "The boy is moving with accelerated motion",
+        "answer_4": "The boy is moving with uniform velocity",
+        "right_answer": "The boy is moving with accelerated motion"
+      },
+
+      {
+        "title": "Velocity is defined as _____ per time.",
+        "answer_1": "distance",
+        "answer_2": "displacement",
+        "answer_3": "power",
+        "answer_4": "acceleration",
+        "right_answer": "displacement"
+      },
+
+      {
+        "title": "Which of the following is true of a free-falling body?",
+        "answer_1": "It moves with non-uniform motion",
+        "answer_2": "It has zero velocity",
+        "answer_3": "It has constant non-zero acceleration",
+        "answer_4": "It has non-uniform acceleration",
+        "right_answer": "It has constant non-zero acceleration."
+      },
+
+      {
+        "title": "What does the slope of the velocity-time graph give?",
+        "answer_1": "speed",
+        "answer_2": "velocity",
+        "answer_3": "acceleration",
+        "answer_4": "displacement",
+        "right_answer": "acceleration"
+      },
+
+    {
+      "title": "What does the slope of the distance-time graph give?",
+      "answer_1": "speed",
+      "answer_2": "velocity",
+      "answer_3": "acceleration",
+      "answer_4": "displacement",
+      "right_answer": "speed"
+    },
+
+    {
+      "title": "The physical quantity that has both magnitude and direction is known as",
+      "answer_1": "vectors",
+      "answer_2": "scalars",
+      "answer_3": "Both(a) and (b)",
+      "answer_4": "Neither (a) or (b)",
+      "right_answer": "vectors"
+    },
+
+    {
+      "title": "Which of the following is true of two objects of different masses falling freely near the surface of the moon?",
+      "answer_1": "They both have different accelerations.",
+      "answer_2": "They have the same velocities at any instant",
+      "answer_3": "They experience forces of the same magnitude",
+      "answer_4": "They change their inertia",
+      "right_answer": "They have the same velocities at any instant"
+    },
+
+    {
+      "title": "The formula to find the work done is",
+      "answer_1": "W = F+s",
+      "answer_2": "W = F.s",
+      "answer_3": "W = F-s",
+      "answer_4": "W = F/s",
+      "right_answer": "W = F.s"
+    },
+
+    {
+      "title": "Which of the following statements is true of the value of acceleration due to gravity?",
+      "answer_1": "The value is the same on the equator and poles",
+      "answer_2": "The value is least on poles",
+      "answer_3": "The value is almost negligible on the equator",
+      "answer_4": "The value increases from pole to equator",
+      "right_answer": "The value is almost negligible on the equator"
+    },
+
+    {
+      "title": "The law of gravitation describes the gravitational force between",
+      "answer_1": "any two bodies having mass",
+      "answer_2": "earth and point mass only",
+      "answer_3": "earth and Sun only",
+      "answer_4": "two charged bodies only",
+      "right_answer": " any two bodies having mass"
+    },
+
+    {
+        "title": "The Earth’s atmosphere is held by the",
+        "answer_1": "Wind",
+        "answer_2": "Clouds",
+        "answer_3": "Earth’s magnetic field",
+        "answer_4": "Gravity",
+        "right_answer": "Gravity"
+      },
+
+      {
+        "title": "Which of the following factors does the acceleration due to gravity on the Earth depend upon?",
+        "answer_1": "Mass of the Body",
+        "answer_2": "Mass of the Earth",
+        "answer_3": "The volume of the Body",
+        "answer_4": "Shape and Size of the Body",
+        "right_answer": "Mass of the Earth"
+      },
+
+      {
+        "title": "The weight of an object on the Moon’s surface is",
+        "answer_1": "1/3 rd of the weight on Earth",
+        "answer_2": "1/5 rd of the weight on Earth",
+        "answer_3": "1/6th of the weight on Earth",
+        "answer_4": "1/2 nd of the weight on Earth",
+        "right_answer": "1/6th of the weight on Earth"
+      },
+
+      {
+        "title": "Which of the following is true when a Mango falls from a Mango Tree?",
+        "answer_1": "Only the Earth attracts the Mango.",
+        "answer_2": "Only the Mango attracts the Earth.",
+        "answer_3": "Both Mango and Earth attract each other",
+        "answer_4": "Both Mango and Earth repel each other",
+        "right_answer": "Both Mango and Earth attract each other."
+      },
+
+      {
+        "title": "What is the value of the acceleration due to gravity on the surface of the Earth?",
+        "answer_1": "9.8 m/s2",
+        "answer_2": "18.8 m/s2",
+        "answer_3": "4 m/s2",
+        "answer_4": "12 m/s2",
+        "right_answer": "9.8 m/s2"
+      },
+
+      {
+        "title": "What holds the Earth’s atmosphere?",
+        "answer_1": "Gravity",
+        "answer_2": "Clouds",
+        "answer_3": "Wind",
+        "answer_4": "Earth’s Magnetic Field",
+        "right_answer": "Gravity"
+      },
+
+      {
+        "title": "The gravitational force between two bodies does not depend on",
+        "answer_1": "their masses",
+        "answer_2": "their separation",
+        "answer_3": "the product of their masses",
+        "answer_4": "the medium between two bodies",
+        "right_answer": " the medium between the two bodies"
+      }
+  ]
